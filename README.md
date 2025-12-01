@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I’m Tipsy
 
-<!--
-**TipsyContent/tipsycontent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I make Warframe guides over on YouTube (TipsyContent) and stream on Twitch as **LatentTipsy**.  
+Right now I’m building a small ecosystem of tools, guides, and a Discord community called **Clemmunity**.
 
-Here are some ideas to get you started:
+I mess around with:
+- Js (Discord bots + API stuff)
+- Web projects (working on a website)
+- Home server tinkering
+- Warframe/Soulframe content ideas
+- JAVA, JS/TS, PYTHON, SQL, C#, .NET, HTML/CSS, SWIFT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you see random projects here, they’re probably for videos, bots, or experiments I’m cooking up.  
+Thanks for stopping by ✌️
