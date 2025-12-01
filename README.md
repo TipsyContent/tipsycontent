@@ -1,6 +1,7 @@
 # Hey, I’m Tipsy
 
-I make Warframe guides over on YouTube (TipsyContent) and stream on Twitch as **LatentTipsy**.  
+I make Warframe guides over on YouTube (TipsyContent) and stream on Twitch as **LatentTipsy**.
+I also do a bit of Dev work on my Dev Channel on Youtube (TipsyDev)
 Right now I’m building a small ecosystem of tools, guides, and a Discord community called **Clemmunity**.
 
 I mess around with:
